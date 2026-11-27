@@ -4,7 +4,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=620&lines=Sistemas+y+redes;Construyendo+mi+camino+en+IT;Curiosidad%2C+pr%C3%A1ctica+y+ganas+de+mejorar" alt="Texto animado sobre sistemas, redes y tecnología" />
 </div>
 
-<img align="right" width="270" hspace="10" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animación de una persona programando" />
+<div align="center">
+  <img width="220" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animación de una persona programando" />
+</div>
 
 Soy estudiante de **1.º de Administración de Sistemas Informáticos en Red (ASIR)**. Antes cursé un **grado medio de Sistemas Microinformáticos y Redes (SMR)**, donde empecé a construir mi base en informática.
 
