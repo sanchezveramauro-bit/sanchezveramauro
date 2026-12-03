@@ -1,4 +1,4 @@
-# ¡Hola! Soy estudiante de ASIR 👋
+# ¡Hola Soy Mauro! 👋
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=620&lines=Sistemas+y+redes;Construyendo+mi+camino+en+IT;Curiosidad%2C+pr%C3%A1ctica+y+ganas+de+mejorar" alt="Texto animado sobre sistemas, redes y tecnología" />
